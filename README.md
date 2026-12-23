@@ -14,6 +14,8 @@
 ---
 <!-- LIANGSHUYUAN:BADGE:END -->
 
+简体中文 | [English](README.en.md)
+
 # 题2 · EVO 盈亏归因 Skill
 
 量枢院 TS202610208D7213，v0.9.3。阅读 `evo-pnl-attribution/SKILL.md` 和 `题2成果报告_v0.9.3.md`。推荐 Python 3.11。已归档证据的核验仅使用压缩包及标准库，程序会在临时目录复核：
@@ -37,3 +39,14 @@ python3 -B verify_evidence.py
 复跑开发实验时，将开发原版 ZIP 内的 `results/` 恢复至项目的 `reports/task2_full_history_cohort_20261117T145823249642Z/`。在项目根放置 r5 单文件入口、v0.9.0r3 运行包和 v0.9.3 计划，设置新的执行 ID。按照包内 Skill 的运行说明分会话使用。不改开发原件。
 
 案例以原题2 EVO 项目演示，正式原件已锁定用于只读复核。缺审查、输入变更、账目异常、回放部分失败及修正耗尽时，退出并保留回执。
+
+## 风险边界、社区声明与开源协议
+
+- **数据来源**：Frozen strategy deployment scripts, archived execution receipts, and reconciliation bundles under `evidence/` and `evo-pnl-attribution/`.
+- **核心假设**：Logged order intents, simulated fill prices, and Backtrader broker accounting rules accurately capture the tested workflow mechanics.
+- **关键参数**：Frozen RSI mechanism parameters (`task2_v093_rsi_study_plan.json`), holdout window boundaries, and single-variable ablation toggles.
+- **适用限制**：Attribution applies to the documented frozen daily strategy replay; live microstructure slippage and partial fills are outside archived daily logs.
+- **风险边界**：Diagnostic forensic tool for auditing research strategy PnL sources; reconciled historical discrepancies do not imply live strategy profitability.
+- **非投资建议声明**：本仓库内容仅用于量化研究与教育学习，**不构成任何投资建议**、交易要约或收益承诺；历史回测与样本研究不代表未来表现。
+- **社区项目状态**：本项目由量枢院（PandaAI 生态下的 AI 量化研究共创社区，非 QuantSkills 下属机构）成员 **沐泽** 共创贡献，属于 QuantSkills 社区项目（Community Project），未宣称获得 QuantSkills 官方认证或背书。
+- **开源协议**：本项目采用 [GNU GPL-3.0-only](LICENSE) 开源协议。
